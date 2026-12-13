@@ -812,6 +812,24 @@ textarea.form-control { resize: vertical; min-height: 5.5rem; line-height: 1.5; 
 .registry-links a:hover { opacity: 1; transform: translateY(-2px); }
 .registry-links a:focus-visible { outline: 2px solid var(--cream); outline-offset: 6px; }
 
+/* No clean Honeyfund logo to lift, so it's a cream wordmark sized to sit
+   alongside the logo row above. */
+.registry-honeyfund { margin: -0.5rem 0 2.5rem; }
+.registry-honeyfund p { margin: 0.5rem 0 0; font-style: italic; }
+
+.honeyfund-mark {
+  display: inline-block;
+  font-family: var(--serif);
+  font-size: clamp(1.6rem, 1.1rem + 2vw, 2.3rem);
+  letter-spacing: 0.04em;
+  color: var(--cream);
+  text-decoration: none;
+  opacity: 0.95;
+  transition: opacity 0.2s, transform 0.2s;
+}
+.honeyfund-mark:hover { opacity: 1; transform: translateY(-2px); }
+.honeyfund-mark:focus-visible { outline: 2px solid var(--cream); outline-offset: 6px; }
+
 .registry-card .signoff { font-family: var(--script); font-size: clamp(1.6rem, 1.1rem + 2vw, 2.3rem); margin: 0.25rem 0 0; }
 
 /* --- Photos -------------------------------------------------------------- */
